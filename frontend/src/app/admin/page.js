@@ -160,21 +160,8 @@ const BADGE_OPTIONS = [
   { value: "standard", label: "Standard", color: "#94a3b8", bg: "rgba(148,163,184,0.12)" },
 ];
 
-const INITIAL_ORDERS = [
-  { id: 101, order_ref: "NH-849201-492", customer_name: "Rahul Sharma", customer_phone: "+91 98765 43210", grand_total: 2450, status: "completed", created_at: "Today, 15:30" },
-  { id: 102, order_ref: "NH-739102-183", customer_name: "Priya Patel", customer_phone: "+91 98123 45678", grand_total: 5800, status: "completed", created_at: "Today, 14:15" },
-  { id: 103, order_ref: "NH-629405-921", customer_name: "Ananya Roy", customer_phone: "+91 97654 32109", grand_total: 1200, status: "shipped", created_at: "Today, 12:40" },
-  { id: 104, order_ref: "NH-518392-304", customer_name: "Vikram Malhotra", customer_phone: "+91 99001 12233", grand_total: 3950, status: "pending", created_at: "Yesterday, 19:20" },
-  { id: 105, order_ref: "NH-409182-581", customer_name: "Sneha Reddy", customer_phone: "+91 98450 99887", grand_total: 7200, status: "completed", created_at: "Yesterday, 16:05" },
-];
-
-const INITIAL_VISITORS = [
-  { id: 1, ip_address: "157.48.12.94", user_agent: "Chrome (Macintosh; Intel Mac OS X 10_15_7)", visited_at: "Today, 17:42:10", location: "Bangalore, IN" },
-  { id: 2, ip_address: "49.37.201.18", user_agent: "Safari (iPhone; iOS 17.3)", visited_at: "Today, 17:38:05", location: "Mumbai, IN" },
-  { id: 3, ip_address: "103.21.126.85", user_agent: "Chrome (Windows 11)", visited_at: "Today, 17:25:44", location: "Delhi, IN" },
-  { id: 4, ip_address: "182.74.90.112", user_agent: "Safari (Macintosh)", visited_at: "Today, 16:50:12", location: "Bangalore, IN" },
-  { id: 5, ip_address: "203.192.204.3", user_agent: "Chrome (Android 14; Samsung Galaxy S24)", visited_at: "Today, 16:15:30", location: "Hyderabad, IN" },
-];
+const INITIAL_ORDERS = [];
+const INITIAL_VISITORS = [];
 
 const EMPTY_PRODUCT = {
   name: "", category: "almonds-nuts", badge: "premium",
@@ -214,25 +201,54 @@ export default function AdminDashboardPage() {
   });
 
   const [liveMetrics, setLiveMetrics] = useState({
-    totalVisitors: "18,942",
-    activeUsersToday: "485",
-    completedOrders: "642",
-    grossSalesRevenue: "₹5,82,400"
+    totalVisitors: "0",
+    activeUsersToday: "0",
+    completedOrders: "0",
+    grossSalesRevenue: "₹0"
   });
 
   const router = useRouter();
   const searchInputRef = useRef(null);
 
-  /* ── AUTH ── */
-  useEffect(() => {
+  /* ── AUTH (SERVER-VERIFIED JWT) ── */
+  const getAuthHeaders = () => {
+    const token = typeof window !== "undefined" ? sessionStorage.getItem("nutshub_admin_token") : null;
+    return token ? { Authorization: `Bearer ${token}` } : {};
+  };
+
+  const clearSessionAndRedirect = () => {
     if (typeof window !== "undefined") {
-      const auth = sessionStorage.getItem("nutshub_admin_auth");
-      if (auth !== "authenticated") {
-        router.push("/login");
-      } else {
-        setIsAuthenticated(true);
-      }
+      sessionStorage.removeItem("nutshub_admin_auth");
+      sessionStorage.removeItem("nutshub_admin_user");
+      sessionStorage.removeItem("nutshub_admin_token");
     }
+    router.push("/login");
+  };
+
+  useEffect(() => {
+    const verifyAuth = async () => {
+      if (typeof window === "undefined") return;
+      const auth = sessionStorage.getItem("nutshub_admin_auth");
+      const token = sessionStorage.getItem("nutshub_admin_token");
+      if (auth !== "authenticated" || !token) {
+        clearSessionAndRedirect();
+        return;
+      }
+      try {
+        const res = await fetch("/api/login.php?action=verify", {
+          headers: { Authorization: `Bearer ${token}` }
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.success && data.authenticated) {
+            setIsAuthenticated(true);
+            return;
+          }
+        }
+      } catch (e) {}
+      clearSessionAndRedirect();
+    };
+    verifyAuth();
   }, [router]);
 
   /* ── CATALOG, ORDERS & METRICS SYNC ── */
@@ -242,31 +258,17 @@ export default function AdminDashboardPage() {
       setProducts(getCatalog());
       const unsub = subscribeCatalog((updated) => setProducts(updated));
 
-      // 2. Load stored orders from localStorage if any
-      if (typeof window !== "undefined") {
-        try {
-          const savedOrders = localStorage.getItem("nutshub_orders_data");
-          if (savedOrders) {
-            const parsed = JSON.parse(savedOrders);
-            if (Array.isArray(parsed) && parsed.length > 0) {
-              setOrders(parsed);
-            }
-          }
-          const savedVisitors = localStorage.getItem("nutshub_visitors_data");
-          if (savedVisitors) {
-            const parsedV = JSON.parse(savedVisitors);
-            if (Array.isArray(parsedV) && parsedV.length > 0) {
-              setVisitorLogs(parsedV);
-            }
-          }
-        } catch (e) {}
-      }
-
-      // 3. Fetch backend stats & orders periodically
+      // 2. Fetch backend stats & orders periodically (database only)
       const fetchMetricsAndOrders = async () => {
         try {
+          const headers = getAuthHeaders();
+
           // Fetch stats
-          const res = await fetch("/api/stats.php");
+          const res = await fetch("/api/stats.php", { headers });
+          if (res.status === 401) {
+            clearSessionAndRedirect();
+            return;
+          }
           if (res.ok) {
             const json = await res.json();
             if (json.success && json.metrics) {
@@ -274,14 +276,21 @@ export default function AdminDashboardPage() {
                 ...prev,
                 ...json.metrics
               }));
+              if (Array.isArray(json.metrics.recentVisitors)) {
+                setVisitorLogs(json.metrics.recentVisitors);
+              }
             }
           }
 
           // Fetch orders
-          const resO = await fetch("/api/orders.php");
+          const resO = await fetch("/api/orders.php", { headers });
+          if (resO.status === 401) {
+            clearSessionAndRedirect();
+            return;
+          }
           if (resO.ok) {
             const jsonO = await resO.json();
-            if (jsonO.success && Array.isArray(jsonO.data) && jsonO.data.length > 0) {
+            if (jsonO.success && Array.isArray(jsonO.data)) {
               setOrders(jsonO.data);
             }
           }
@@ -289,7 +298,7 @@ export default function AdminDashboardPage() {
       };
 
       fetchMetricsAndOrders();
-      const interval = setInterval(fetchMetricsAndOrders, 10000);
+      const interval = setInterval(fetchMetricsAndOrders, 5000);
 
       return () => {
         unsub();
@@ -398,22 +407,37 @@ export default function AdminDashboardPage() {
     }
   };
 
-  const handleUpdateOrderStatus = (orderId, newStatus) => {
+  const handleUpdateOrderStatus = async (orderId, newStatus) => {
     const updated = orders.map((o) => (o.id === orderId ? { ...o, status: newStatus } : o));
     setOrders(updated);
-    if (typeof window !== "undefined") {
-      localStorage.setItem("nutshub_orders_data", JSON.stringify(updated));
-    }
+    try {
+      const res = await fetch(`/api/orders.php?id=${orderId}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json", ...getAuthHeaders() },
+        body: JSON.stringify({ id: orderId, status: newStatus })
+      });
+      if (res.status === 401) {
+        clearSessionAndRedirect();
+        return;
+      }
+    } catch (e) {}
     showNotification(`Order status updated to ${newStatus.toUpperCase()}`);
   };
 
-  const handleDeleteOrder = (orderId) => {
+  const handleDeleteOrder = async (orderId) => {
     const updated = orders.filter((o) => o.id !== orderId);
     setOrders(updated);
-    if (typeof window !== "undefined") {
-      localStorage.setItem("nutshub_orders_data", JSON.stringify(updated));
-    }
-    showNotification("Order record removed from panel", "info");
+    try {
+      const res = await fetch(`/api/orders.php?id=${orderId}`, {
+        method: "DELETE",
+        headers: getAuthHeaders()
+      });
+      if (res.status === 401) {
+        clearSessionAndRedirect();
+        return;
+      }
+    } catch (e) {}
+    showNotification("Order record removed from database", "info");
   };
 
   const handleSaveSettings = (e) => {
@@ -446,7 +470,7 @@ export default function AdminDashboardPage() {
 
   /* ── STATS COMPUTATION ── */
   const stats = useMemo(() => {
-    const totalRev = orders.reduce((sum, o) => sum + (o.status === "completed" ? (parseFloat(o.grand_total) || 0) : 0), 582400);
+    const totalRev = orders.reduce((sum, o) => sum + (o.status === "completed" ? (parseFloat(o.grand_total) || 0) : 0), 0);
     return {
       totalProducts: products.length,
       categories: new Set(products.map((p) => p.category)).size,
@@ -1059,7 +1083,30 @@ export default function AdminDashboardPage() {
                 <p className="page-subtitle">Track live site visitors, IP addresses, and user browser telemetry.</p>
               </div>
               <div className="page-actions">
-                <button className="btn-primary-action" onClick={() => showNotification("Refreshed visitor telemetry logs!", "info")}>
+                <button
+                  className="btn-primary-action"
+                  onClick={async () => {
+                    try {
+                      const res = await fetch("/api/stats.php", { headers: getAuthHeaders() });
+                      if (res.status === 401) {
+                        clearSessionAndRedirect();
+                        return;
+                      }
+                      if (res.ok) {
+                        const json = await res.json();
+                        if (json.success && json.metrics) {
+                          setLiveMetrics((prev) => ({ ...prev, ...json.metrics }));
+                          if (Array.isArray(json.metrics.recentVisitors)) {
+                            setVisitorLogs(json.metrics.recentVisitors);
+                          }
+                        }
+                      }
+                      showNotification("Refreshed live visitor telemetry from database!", "info");
+                    } catch (e) {
+                      showNotification("Failed to refresh telemetry.", "error");
+                    }
+                  }}
+                >
                   {Icons.refresh} <span>Refresh Telemetry</span>
                 </button>
               </div>
@@ -1083,8 +1130,8 @@ export default function AdminDashboardPage() {
               <div className="overview-stat-card">
                 <div className="osc-icon-wrap gold"><span className="osc-icon">⚡</span></div>
                 <div className="osc-info">
-                  <span className="osc-value">99.8%</span>
-                  <span className="osc-label">Uptime Metric</span>
+                  <span className="osc-value">{liveMetrics.todayPageviews || "0"}</span>
+                  <span className="osc-label">Today&apos;s Pageviews</span>
                 </div>
               </div>
             </div>
@@ -1101,15 +1148,26 @@ export default function AdminDashboardPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  {visitorLogs.map((v) => (
-                    <tr key={v.id}>
-                      <td><span style={{ color: "#c89b3c", fontWeight: "800" }}>#{v.id}</span></td>
-                      <td><code className="ip-code">{v.ip_address}</code></td>
-                      <td>{v.location || "India (Live)"}</td>
-                      <td style={{ fontSize: "0.85rem", color: "rgba(255,255,255,0.8)" }}>{v.user_agent}</td>
-                      <td style={{ color: "#f5d078", fontSize: "0.82rem" }}>{v.visited_at}</td>
+                  {visitorLogs.length === 0 ? (
+                    <tr>
+                      <td colSpan="5" style={{ textAlign: "center", padding: "2rem", color: "rgba(255,255,255,0.6)" }}>
+                        No visitor logs recorded in the database yet.
+                      </td>
                     </tr>
-                  ))}
+                  ) : (
+                    visitorLogs.map((v) => (
+                      <tr key={v.id}>
+                        <td><span style={{ color: "#c89b3c", fontWeight: "800" }}>#{v.id}</span></td>
+                        <td><code className="ip-code">{v.ip_address}</code></td>
+                        <td>{v.location && v.location !== "Unknown" ? v.location : "Direct / Unresolved"}</td>
+                        <td style={{ fontSize: "0.85rem", color: "rgba(255,255,255,0.8)" }}>
+                          {v.page_url ? <span style={{ color: "#34d399", marginRight: "8px", fontWeight: 600 }}>{v.page_url}</span> : null}
+                          {v.user_agent}
+                        </td>
+                        <td style={{ color: "#f5d078", fontSize: "0.82rem" }}>{v.visited_at}</td>
+                      </tr>
+                    ))
+                  )}
                 </tbody>
               </table>
             </div>

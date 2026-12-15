@@ -3,8 +3,9 @@ import PageHeroHeader from "@/components/PageHeroHeader";
 import { PRODUCTS } from "@/data/products";
 
 export const metadata = {
-  title: "Customized Dry Fruit Gift Boxes | NutsHub Bangalore",
-  description: "Build custom 2x2, 2x3, and 3x3 grid wooden dry fruit gift boxes for Diwali, weddings, and corporate gifting with instant WhatsApp ordering."
+  title: "Gift Boxes — Custom Corporate & Festive Hampers",
+  description: "Build custom 2x2, 2x3, and 3x3 grid wooden dry fruit gift boxes for Diwali, weddings, and corporate gifting with instant WhatsApp ordering.",
+  alternates: { canonical: "/gift-box" },
 };
 
 export default function GiftBoxPage() {

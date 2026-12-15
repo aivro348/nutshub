@@ -17,8 +17,9 @@ export default function GoogleAnalyticsPageView() {
         });
       }
 
-      // Track server-side visitor
-      fetch("/api/track_visitor.php").catch(() => {});
+      // Track server-side real user visitor with current page path
+      const pagePath = pathname || "/";
+      fetch(`/api/track_visitor.php?page=${encodeURIComponent(pagePath)}`).catch(() => {});
     }
   }, [pathname, searchParams]);
 

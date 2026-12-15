@@ -6,6 +6,33 @@ const STORAGE_KEY = "nutshub_catalog_override_v3";
 const LISTENERS = new Set();
 let memoryCatalog = null;
 
+async function postJsonWithPhpFallback(nextUrl, phpUrl, options) {
+  const token =
+    typeof window !== "undefined" ? sessionStorage.getItem("nutshub_admin_token") : null;
+  const authHeaders = token ? { Authorization: `Bearer ${token}` } : {};
+  const mergedOptions = {
+    ...options,
+    headers: {
+      ...(options.headers || {}),
+      ...authHeaders
+    }
+  };
+
+  for (const url of [nextUrl, phpUrl]) {
+    try {
+      const res = await fetch(url, mergedOptions);
+      const ct = res.headers.get("content-type") || "";
+      if (res.ok && ct.includes("application/json")) {
+        const json = await res.json();
+        if (json.success) return json;
+      }
+    } catch (e) {
+      // Fall through to next endpoint
+    }
+  }
+  return null;
+}
+
 /**
  * Upload image to server if it's a Base64 Data URL
  */
@@ -13,39 +40,14 @@ export async function uploadImageIfNeeded(imageUrl) {
   if (!imageUrl || typeof imageUrl !== "string") return "/images/almonds.png";
   if (!imageUrl.startsWith("data:image")) return imageUrl;
 
-  try {
-    const res = await fetch("/api/upload", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ image: imageUrl })
-    });
-    if (res.ok) {
-      const json = await res.json();
-      if (json.success && json.url) {
-        return json.url;
-      }
-    }
-  } catch (e) {
-    console.warn("Failed to upload image to /api/upload:", e);
+  const json = await postJsonWithPhpFallback("/api/upload", "/api/upload.php", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ image: imageUrl })
+  });
+  if (json?.url) {
+    return json.url;
   }
-
-  // Fallback try upload.php for PHP hosting environment
-  try {
-    const res = await fetch("/api/upload.php", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ image: imageUrl })
-    });
-    if (res.ok) {
-      const json = await res.json();
-      if (json.success && json.url) {
-        return json.url;
-      }
-    }
-  } catch (e) {
-    // Ignore fallback failure
-  }
-
   return imageUrl;
 }
 
@@ -153,16 +155,12 @@ export async function addProduct(productData) {
   const updated = [newProduct, ...current];
   saveCatalogLocal(updated);
 
-  // Dispatch to Next.js API
-  try {
-    await fetch("/api/products", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(newProduct)
-    });
-  } catch (e) {
-    console.warn("Error syncing addProduct to backend API:", e);
-  }
+  // Sync to Next.js API or Hostinger PHP/MySQL backend
+  await postJsonWithPhpFallback("/api/products", "/api/products.php", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(newProduct)
+  });
 
   return newProduct;
 }
@@ -191,16 +189,16 @@ export async function updateProduct(id, updatedFields) {
   });
   saveCatalogLocal(updated);
 
-  // Dispatch to Next.js API
-  try {
-    await fetch(`/api/products/${id}`, {
+  // Sync to Next.js API or Hostinger PHP/MySQL backend
+  await postJsonWithPhpFallback(
+    `/api/products/${encodeURIComponent(id)}`,
+    `/api/products.php?id=${encodeURIComponent(id)}`,
+    {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(updatedFields)
-    });
-  } catch (e) {
-    console.warn(`Error syncing updateProduct (${id}) to backend API:`, e);
-  }
+      body: JSON.stringify({ ...updatedFields, id })
+    }
+  );
 }
 
 /**
@@ -211,13 +209,11 @@ export async function deleteProduct(id) {
   const updated = current.filter((item) => item.id !== id);
   saveCatalogLocal(updated);
 
-  try {
-    await fetch(`/api/products/${id}`, {
-      method: "DELETE"
-    });
-  } catch (e) {
-    console.warn(`Error syncing deleteProduct (${id}) to backend API:`, e);
-  }
+  await postJsonWithPhpFallback(
+    `/api/products/${encodeURIComponent(id)}`,
+    `/api/products.php?id=${encodeURIComponent(id)}`,
+    { method: "DELETE" }
+  );
 }
 
 /**

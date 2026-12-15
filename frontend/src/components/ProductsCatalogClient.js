@@ -39,7 +39,12 @@ export default function ProductsCatalogClient() {
   const [viewMode, setViewMode] = useState("grid"); // "grid", "grouped", "list"
   const [showMobileFilters, setShowMobileFilters] = useState(false);
   const [addedItems, setAddedItems] = useState({});
+  const [visibleCount, setVisibleCount] = useState(20);
   const [, startTransition] = useTransition();
+
+  useEffect(() => {
+    setVisibleCount(20);
+  }, [searchTerm, selectedCategory, selectedBadge, maxPrice, minRating, sortBy]);
 
   // Subscribe to live catalog update (cross-tab & admin changes)
   useEffect(() => {
@@ -475,16 +480,17 @@ export default function ProductsCatalogClient() {
             </div>
           ) : (
             /* STANDARD GRID OR LIST VIEW */
-            <div className={`catalog-${viewMode}-grid`}>
-              {filteredProducts.map((product) => {
-                const meta = getProductMeta(product);
-                const isAdded = addedItems[product.id];
+            <>
+              <div className={`catalog-${viewMode}-grid`}>
+                {filteredProducts.slice(0, visibleCount).map((product, idx) => {
+                  const meta = getProductMeta(product);
+                  const isAdded = addedItems[product.id];
 
-                return (
-                  <div key={product.id} className="ecom-product-card">
-                    <Link href={`/products/${product.id}`} className="card-media-link">
-                      <div className="media-stage">
-                        <ProductVisual product={product} />
+                  return (
+                    <div key={product.id} className="ecom-product-card">
+                      <Link href={`/products/${product.id}`} className="card-media-link">
+                        <div className="media-stage">
+                          <ProductVisual product={product} priority={idx < 8} />
                         <span className="discount-badge">{meta.discountPercent}% OFF</span>
                         {product.badge === "bestseller" && (
                           <span className="badge-tag bestseller">BESTSELLER</span>
@@ -540,7 +546,29 @@ export default function ProductsCatalogClient() {
                   </div>
                 );
               })}
-            </div>
+              </div>
+              {visibleCount < filteredProducts.length && (
+                <div style={{ display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount((prev) => prev + 20)}
+                    style={{
+                      padding: "0.85rem 2rem",
+                      borderRadius: "999px",
+                      border: "1px solid #c89b3c",
+                      background: "#121a16",
+                      color: "#dfb76c",
+                      fontWeight: 700,
+                      fontSize: "0.95rem",
+                      cursor: "pointer",
+                      boxShadow: "0 8px 20px rgba(0,0,0,0.12)",
+                    }}
+                  >
+                    Load More Products ({filteredProducts.length - visibleCount} remaining)
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </main>
       </div>
@@ -860,6 +888,7 @@ export default function ProductsCatalogClient() {
           display: grid;
           grid-template-columns: 280px 1fr;
           gap: 2rem;
+          align-items: start;
         }
 
         /* Sidebar */
@@ -870,6 +899,11 @@ export default function ProductsCatalogClient() {
           padding: 1.5rem;
           box-shadow: 0 8px 30px rgba(0, 0, 0, 0.03);
           height: fit-content;
+          position: sticky;
+          top: 96px;
+          max-height: calc(100vh - 112px);
+          overflow-y: auto;
+          scrollbar-width: thin;
         }
 
         .sidebar-header {
@@ -1112,7 +1146,7 @@ export default function ProductsCatalogClient() {
         .media-stage {
           position: relative;
           width: 100%;
-          padding-top: 80%;
+          aspect-ratio: 5 / 4;
           background: #fafaf7;
           overflow: hidden;
         }

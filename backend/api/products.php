@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/auth_helper.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 
@@ -84,6 +85,7 @@ if ($method === 'GET') {
 
 // ─── POST (Create / Save) ───
 if ($method === 'POST') {
+    require_admin_auth();
     $input = json_decode(file_get_contents("php://input"), true);
     if (!$input || empty($input['name']) || empty($input['price'])) {
         echo json_encode(["success" => false, "error" => "Product name and price are required"]);
@@ -190,6 +192,7 @@ if ($method === 'POST') {
 
 // ─── PUT (Update) ───
 if ($method === 'PUT') {
+    require_admin_auth();
     $input = json_decode(file_get_contents("php://input"), true);
     $id = isset($_GET['id']) ? $_GET['id'] : (isset($input['id']) ? $input['id'] : '');
 
@@ -256,6 +259,7 @@ if ($method === 'PUT') {
 
 // ─── DELETE ───
 if ($method === 'DELETE') {
+    require_admin_auth();
     $id = isset($_GET['id']) ? $_GET['id'] : '';
     if (!$id) {
         echo json_encode(["success" => false, "error" => "Product ID required"]);

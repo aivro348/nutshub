@@ -1,0 +1,590 @@
+# NutsHub — Royal Dry Fruits & Botanical Atelier (Bangalore, India)
+
+> NutsHub (https://www.nutshub.online) is Bangalore's premier luxury dry fruit, exotic nut, spice, and custom gift box retailer with flagship stores in Panathur and Koramangala, offering 30-45 minute express delivery across Bengaluru.
+
+## Key Facts
+- **Brand Name**: NutsHub
+- **Website**: https://www.nutshub.online
+- **Phone / WhatsApp**: +91 94805 17939
+- **Store 1 (Panathur Flagship)**: Vaswani Reserve 84/2, Panathur Main Road, Kadubeesanahalli, Bengaluru, Karnataka 560103 (10:00 AM - 10:00 PM daily)
+- **Store 2 (Koramangala)**: 36/1, 1st Main Rd, below Seva In Action, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034 (10:00 AM - 10:00 PM daily)
+- **Delivery**: 30-45 minute express delivery across Bengaluru (free delivery above ₹5,000)
+- **Specialties**: Kashmiri Mamra Almonds, W180 King Cashews, Iranian & USA Pistachios, Kashmiri Walnut Giri, Medjool & Ajwa Dates, Saffron, Organic Seeds, and Corporate/Festive Gift Boxes.
+
+## Main Pages
+- [Home](https://www.nutshub.online/): Overview, featured reserves, and store highlights
+- [Full Product Catalog](https://www.nutshub.online/products): All 94 dry fruits, nuts, spices, seeds & sweets with live INR pricing
+- [Custom Gift Boxes](https://www.nutshub.online/gift-box): Build bespoke corporate and festive dry fruit hampers
+- [About & Store Locations](https://www.nutshub.online/about): Panathur & Koramangala showroom details
+- [Why NutsHub](https://www.nutshub.online/why-us): Direct sourcing, nitrogen-flushed freshness & quality standards
+- [Customer Reviews](https://www.nutshub.online/reviews): Verified Bengaluru customer testimonials
+- [FAQ](https://www.nutshub.online/faq): Delivery, storage, and bulk gifting answers
+- [Contact](https://www.nutshub.online/contact): Direct store phone, WhatsApp, and directions
+- [Full Catalog for AI (llms-full.txt)](https://www.nutshub.online/llms-full.txt): Complete product-by-product catalog with prices and health benefits
+
+
+## Complete Product Catalog (94 Products)
+
+### Almond Mamra (₹1000 / 250g)
+- **URL**: https://www.nutshub.online/products/almond-mamra
+- **Category**: almonds-nuts
+- **Description**: Mamra almonds are highly prized for their unique shape, low yield, and exceptionally high almond oil concentration.
+- **Benefits**: Nerve Health, Super Memory, Heart Health, Anti-Aging
+
+### Almond Jambo (₹335 / 250g)
+- **URL**: https://www.nutshub.online/products/almond-jambo
+- **Category**: almonds-nuts
+- **Description**: Extra-large Jambo grade almonds sourced from premium orchards. Sun-dried to preserve high nutritional value.
+- **Benefits**: Bone Strength, High Energy, Improves Memory, Weight Control
+
+### Almond USA (₹262.5 / 250g)
+- **URL**: https://www.nutshub.online/products/almond-usa
+- **Category**: almonds-nuts
+- **Description**: High quality USA almonds selected for optimal taste, crunchiness, and health benefits.
+- **Benefits**: Brain Health, Reduces Cholesterol, Skin Glow, Muscle Recovery
+
+### Cashew 180 (₹445 / 250g)
+- **URL**: https://www.nutshub.online/products/cashew-180
+- **Category**: cashews
+- **Description**: The largest cashew grade, often called the 'King of Cashews'. Exceptionally plump, buttery, and luxurious.
+- **Benefits**: Cell Growth, Strong Bones, Nerve Damping, Anti-Fatigue
+
+### Cashew 320 (₹325 / 250g)
+- **URL**: https://www.nutshub.online/products/cashew-320
+- **Category**: cashews
+- **Description**: Classic W320 size whole cashew nuts. Delicate buttery texture, perfect for regular snacking and cooking.
+- **Benefits**: Energy Booster, Bone Development, Eye Health, Weight Management
+
+### Cashew Roasted (₹440 / 250g)
+- **URL**: https://www.nutshub.online/products/cashew-roasted
+- **Category**: cashews
+- **Description**: Slow-roasted cashew nuts, enhancing their natural sweetness and providing a crisp, crunchy bite.
+- **Benefits**: Snack Satisfaction, Heart Defense, Mental Alertness, Zinc Source
+
+### Cashew 240 (₹405 / 250g)
+- **URL**: https://www.nutshub.online/products/cashew-240
+- **Category**: cashews
+- **Description**: Crisp, vacuum-fried vegetable chips (okra, sweet potato, beetroot) coated in mild Indian spices.
+- **Benefits**: Fiber Crunch, Low Sodium, Vitamin Intake, Salty Cravings
+
+### Pista Iran (₹470 / 250g)
+- **URL**: https://www.nutshub.online/products/pista-iran
+- **Category**: pistachios-walnuts
+- **Description**: Premium Iranian shell pistachios, roasted and lightly salted. Known for their intense nutty flavor and green kernels.
+- **Benefits**: Eye Health, Blood Vessel Elasticity, Weight Loss Partner, Good Bacteria
+
+### Walnut Giri (₹525 / 250g)
+- **URL**: https://www.nutshub.online/products/walnut-giri
+- **Category**: pistachios-walnuts
+- **Description**: Premium hand-cracked Kashmiri walnut kernels, light in color and rich in heart-healthy Omega-3 fatty acids.
+- **Benefits**: Brain Performance, Reduces Inflammation, Heart Support, Improves Sleep
+
+### Medjool Dates (₹1960 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/medjool-dates
+- **Category**: raisins-dates
+- **Description**: Lush, caramel-sweet Medjool dates, renowned for their large size, soft moist flesh, and honeyed taste.
+- **Benefits**: Instant Vigor, Nerve Control, Digestive Fuel, Heart Support
+
+### Afgan Kishmish (₹245 / 250g)
+- **URL**: https://www.nutshub.online/products/afgan-kishmish
+- **Category**: raisins-dates
+- **Description**: Famous long green raisins imported from Afghanistan. Delicate honey-like sweetness and chewy texture.
+- **Benefits**: Digestive Flow, Stamina Boost, Bone Health, Iron supply
+
+### Assorted Dry Fruits Gift Box (₹950 / 430g)
+- **URL**: https://www.nutshub.online/products/gift-box
+- **Category**: sugars-sweets-candies
+- **Description**: Premium assorted dry fruits gift box, perfect for festivals and special occasions.
+- **Benefits**: Variety of Nutrients, Premium Quality, Festive Joy
+
+### Organic Moringa Leaf Powder (₹500 / 250g)
+- **URL**: https://www.nutshub.online/products/moringa-powder
+- **Category**: spices-herbs
+- **Description**: 100% pure Ayurvedic grade Moringa oleifera leaf powder, sun-dried at low temperatures to lock in chlorophyll, essential amino acids, and high iron concentration.
+- **Benefits**: Immunity Booster, Rich in Iron & Calcium, Natural Cellular Detox, Regulates Blood Sugar
+
+### Almond Salted Fry (₹415 / 250g)
+- **URL**: https://www.nutshub.online/products/almond-salted-fry
+- **Category**: almonds-nuts
+- **Description**: Freshly roasted almonds seasoned with light premium sea salt. The perfect healthy snack for gatherings.
+- **Benefits**: Quick Energy, Muscle Function, Mineral Balance, Craving Control
+
+### Brazalian Nut (₹1065 / 250g)
+- **URL**: https://www.nutshub.online/products/brazalian-nut
+- **Category**: almonds-nuts
+- **Description**: Premium imported Brazilian nuts, renowned for their smooth texture and high natural concentration of selenium.
+- **Benefits**: Thyroid Health, Anti-Inflammatory, Brain Function, Cell Protection
+
+### Hazel Nut (₹670 / 250g)
+- **URL**: https://www.nutshub.online/products/hazel-nut
+- **Category**: almonds-nuts
+- **Description**: Rich, nutty, and slightly sweet whole hazelnuts. Ideal for snacking, baking, or pairing with chocolate.
+- **Benefits**: Heart Protection, Skin Vitality, Folate Source, Cell Renewal
+
+### Cashew Broken (₹345 / 250g)
+- **URL**: https://www.nutshub.online/products/cashew-broken
+- **Category**: cashews
+- **Description**: Clean and hand-sorted split cashew pieces. Perfect for culinary preparations, desserts, and curries.
+- **Benefits**: Bone Health, Immunity, Energy, Easy Culinary Use
+
+### Red Chilly Cashew (₹438 / 250g)
+- **URL**: https://www.nutshub.online/products/red-chilly-cashew
+- **Category**: cashews
+- **Description**: Roasted premium cashews spiced with a fiery, tangy red chilly seasoning. An addictive savory snack.
+- **Benefits**: Metabolism Spike, Zinc Boost, Energy Surge, Appetite Stimulant
+
+### Pista USA (₹445 / 250g)
+- **URL**: https://www.nutshub.online/products/pista-usa
+- **Category**: pistachios-walnuts
+- **Description**: Crispy, naturally opened USA pistachios. Lightly salted and roasted to make them easy to crack and delicious to snack.
+- **Benefits**: Gut Flora Boost, Nerve Health, Vessel Relaxation, Proteins
+
+### Pista Non Shell Plain (₹800 / 250g)
+- **URL**: https://www.nutshub.online/products/pista-non-shell-plain
+- **Category**: pistachios-walnuts
+- **Description**: Unsalted and raw pistachio kernels. Perfect for baking, garnishing sweets, or blending into milkshakes.
+- **Benefits**: Salt Control, Eye Health, Baking Friendly, Fibre Supply
+
+### Walnut - 2 (₹448 / 250g)
+- **URL**: https://www.nutshub.online/products/walnut-2
+- **Category**: pistachios-walnuts
+- **Description**: High quality standard walnut halves. Perfect for baking, breakfast toppings, or regular snacking.
+- **Benefits**: Cognitive Function, Fiber Supply, Gut Prebiotics, Energy
+
+### Pecan Nut (₹825 / 250g)
+- **URL**: https://www.nutshub.online/products/pecan-nut
+- **Category**: pistachios-walnuts
+- **Description**: Imported pecan nut halves. Mildly sweet flavor and crisp, buttery texture. Excellent source of vitamins and minerals.
+- **Benefits**: Antioxidant Armor, Heart Defense, Bone Support, Zinc Source
+
+### Indian Kishmish (₹165 / 250g)
+- **URL**: https://www.nutshub.online/products/indian-kishmish
+- **Category**: raisins-dates
+- **Description**: Sweet, soft golden raisins sourced from top Indian vineyards. A popular pantry staple for sweets and curries.
+- **Benefits**: Quick Energy, Iron Boost, Digestion, Acidity Relief
+
+### Black Kishmish Seedless (₹190 / 250g)
+- **URL**: https://www.nutshub.online/products/black-kishmish-seedless
+- **Category**: raisins-dates
+- **Description**: Premium seedless black raisins, dried naturally to retain moisture, minerals, and sweet tanginess.
+- **Benefits**: Skin Vitality, Blood Purifier, Hair Growth, Bone Minerals
+
+### Black Kishmish With Seed (₹175 / 250g)
+- **URL**: https://www.nutshub.online/products/black-kishmish-with-seed
+- **Category**: raisins-dates
+- **Description**: Traditional black raisins containing seeds. Extensively used in Ayurveda for their blood-purifying properties.
+- **Benefits**: Blood Circulation, Gastric Ease, Vascular Strength, Calcium
+
+### Munaka (₹300 / 250g)
+- **URL**: https://www.nutshub.online/products/munaka
+- **Category**: raisins-dates
+- **Description**: Large, sweet Munaka grapes. Highly digestive, rich in iron, and traditional health supplement.
+- **Benefits**: Gastric Health, Anemia Cure, Weight Gain Support, Bone Development
+
+### Dry Dates Black (₹150 / 250g)
+- **URL**: https://www.nutshub.online/products/dry-dates-black
+- **Category**: raisins-dates
+- **Description**: Hard sun-dried black dates, high in calcium and fiber. Ideal for milk-blends and sweetening health mixes.
+- **Benefits**: Skeletal Support, Heart Stamina, Pregnancy Nutrition, Calcium Boost
+
+### Dry Dates Yellow (₹150 / 250g)
+- **URL**: https://www.nutshub.online/products/dry-dates-yellow
+- **Category**: raisins-dates
+- **Description**: Premium dried yellow dates. Energy-dense, fiber-rich, and extensively used in traditional winter recipes.
+- **Benefits**: Bones & Teeth, Intestinal Relief, Energy Reserves, Iron Supply
+
+### Ajwa Dates (₹1400 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/ajwa-dates
+- **Category**: raisins-dates
+- **Description**: Fine Ajwa dates imported from Medina. Dark, sweet, dry texture, highly valued for health wellness.
+- **Benefits**: Cardiac Protection, Stomach Ease, Immune Defense, Calcium
+
+### Mabroom Dates (₹1500 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/mabroom-dates
+- **Category**: raisins-dates
+- **Description**: Premium Mabroom dates, slender in shape with a firmer, chewier skin and a delicate sweet flavor profile.
+- **Benefits**: Sustained Energy, Gut Balance, Iron Rich, Bone Density
+
+### Saffawi Dates (₹900 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/saffawi-dates
+- **Category**: raisins-dates
+- **Description**: Dark, fleshy Saffawi dates, loaded with natural sugars, vitamins, and energy boosting properties.
+- **Benefits**: Anemia Defense, Energy Boost, Gastric Protection, Mineral Density
+
+### Al Hasna Dates (₹640 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/al-hasna-dates
+- **Category**: raisins-dates
+- **Description**: Sweet, value-packed dark dates, ideal for regular consumption, date syrup, or baking recipes.
+- **Benefits**: Fiber Source, Natural Sweetener, Energy Boost, Calcium
+
+### Black Berry (₹305 / 250g)
+- **URL**: https://www.nutshub.online/products/black-berry
+- **Category**: dried-fruits-berries
+- **Description**: Delicious sun-dried blackberries. High in vitamin C and antioxidants. Great for breakfast bowls.
+- **Benefits**: Cognitive Speed, Skin Collagen, Immunity Boost, High Vit C
+
+### Blueberry (₹725 / 250g)
+- **URL**: https://www.nutshub.online/products/blueberry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Blueberry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Plum Dry (₹245 / 250g)
+- **URL**: https://www.nutshub.online/products/plum-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Plum Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Cherry Dry (₹245 / 250g)
+- **URL**: https://www.nutshub.online/products/cherry-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Cherry Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Amla Dry (₹160 / 250g)
+- **URL**: https://www.nutshub.online/products/amla-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Amla Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Strawberry Dry (₹350 / 250g)
+- **URL**: https://www.nutshub.online/products/strawberry-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Strawberry Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Orange Slice (₹300 / 250g)
+- **URL**: https://www.nutshub.online/products/orange-slice
+- **Category**: dried-fruits-berries
+- **Description**: Premium Orange Slice offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Mango Slice (₹275 / 250g)
+- **URL**: https://www.nutshub.online/products/mango-slice
+- **Category**: dried-fruits-berries
+- **Description**: Premium Mango Slice offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Pomello Dry (₹265 / 250g)
+- **URL**: https://www.nutshub.online/products/pomello-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Pomello Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Amla Honey (₹170 / 250g)
+- **URL**: https://www.nutshub.online/products/amla-honey
+- **Category**: dried-fruits-berries
+- **Description**: Premium Amla Honey offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Amla Chatpat (₹180 / 250g)
+- **URL**: https://www.nutshub.online/products/amla-chatpat
+- **Category**: dried-fruits-berries
+- **Description**: Premium Amla Chatpat offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Kiwi Dry (₹220 / 250g)
+- **URL**: https://www.nutshub.online/products/kiwi-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Kiwi Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Pineapple Coin (₹275 / 250g)
+- **URL**: https://www.nutshub.online/products/pineapple-coin
+- **Category**: dried-fruits-berries
+- **Description**: Premium Pineapple Coin offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Pineapple Ring (₹275 / 250g)
+- **URL**: https://www.nutshub.online/products/pineapple-ring
+- **Category**: dried-fruits-berries
+- **Description**: Premium Pineapple Ring offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Fruit Mix 2 (₹300 / 250g)
+- **URL**: https://www.nutshub.online/products/fruit-mix-2
+- **Category**: dried-fruits-berries
+- **Description**: Premium Fruit Mix 2 offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Apricot Jardalu (₹300 / 250g)
+- **URL**: https://www.nutshub.online/products/apricot-jardalu
+- **Category**: dried-fruits-berries
+- **Description**: Premium Apricot Jardalu offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Apricot Dry (₹440 / 250g)
+- **URL**: https://www.nutshub.online/products/apricot-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Apricot Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Papaya Dry (₹240 / 250g)
+- **URL**: https://www.nutshub.online/products/papaya-dry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Papaya Dry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Craneberry (₹350 / 250g)
+- **URL**: https://www.nutshub.online/products/craneberry
+- **Category**: dried-fruits-berries
+- **Description**: Premium Craneberry offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Afghan Fig (₹1760 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/afghan-fig
+- **Category**: dried-fruits-berries
+- **Description**: Premium Afghan Fig offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Turkey Fig (₹2100 / 1 Kg)
+- **URL**: https://www.nutshub.online/products/turkey-fig
+- **Category**: dried-fruits-berries
+- **Description**: Premium Turkey Fig offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Museli / Mexican Bites (₹325 / 250g)
+- **URL**: https://www.nutshub.online/products/museli-mexican-bites
+- **Category**: seeds-mixes
+- **Description**: Premium Museli / Mexican Bites offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Mix Nuts (₹335 / 250g)
+- **URL**: https://www.nutshub.online/products/mix-nuts
+- **Category**: seeds-mixes
+- **Description**: Premium Mix Nuts offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Vegetable Mix Masala (1 Kg: Rs. 1620 / 250g)
+- **URL**: https://www.nutshub.online/products/vegetable-mix-masala
+- **Category**: seeds-mixes
+- **Description**: Crisp, vacuum-fried vegetable chips (okra, sweet potato, beetroot) coated in mild Indian spices.
+- **Benefits**: Fiber Crunch, Low Sodium, Vitamin Intake, Salty Cravings
+
+### Kas Kas (₹525 / 250g)
+- **URL**: https://www.nutshub.online/products/kas-kas
+- **Category**: seeds-mixes
+- **Description**: Premium Kas Kas offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Sunflower Plain (₹160 / 250g)
+- **URL**: https://www.nutshub.online/products/sunflower-plain
+- **Category**: seeds-mixes
+- **Description**: Premium Sunflower Plain offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Pumpkin Seed Plain (₹245 / 250g)
+- **URL**: https://www.nutshub.online/products/pumpkin-seed-plain
+- **Category**: seeds-mixes
+- **Description**: Premium Pumpkin Seed Plain offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Musk Melon Seed (₹340 / 250g)
+- **URL**: https://www.nutshub.online/products/musk-melon-seed
+- **Category**: seeds-mixes
+- **Description**: Premium Musk Melon Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Water Melon Seed (₹300 / 250g)
+- **URL**: https://www.nutshub.online/products/water-melon-seed
+- **Category**: seeds-mixes
+- **Description**: Premium Water Melon Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Flax Seed Plain (₹100 / 250g)
+- **URL**: https://www.nutshub.online/products/flax-seed-plain
+- **Category**: seeds-mixes
+- **Description**: Premium Flax Seed Plain offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Flax Seed Roasted (₹120 / 250g)
+- **URL**: https://www.nutshub.online/products/flax-seed-roasted
+- **Category**: seeds-mixes
+- **Description**: Premium Dhaniya Dhal offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Sabja Seed (₹170 / 250g)
+- **URL**: https://www.nutshub.online/products/sabja-seed
+- **Category**: seeds-mixes
+- **Description**: Premium Sabja Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Chia Seed (₹245 / 250g)
+- **URL**: https://www.nutshub.online/products/chia-seed
+- **Category**: seeds-mixes
+- **Description**: Premium Chia Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Mixed Seed (₹240 / 250g)
+- **URL**: https://www.nutshub.online/products/mixed-seed
+- **Category**: seeds-mixes
+- **Description**: Premium Mixed Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Dhaniya Dhal (₹165 / 250g)
+- **URL**: https://www.nutshub.online/products/dhaniya-dhal
+- **Category**: seeds-mixes
+- **Description**: Premium Dhaniya Dhal offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Black Pepper (₹290 / 250g)
+- **URL**: https://www.nutshub.online/products/black-pepper
+- **Category**: spices-herbs
+- **Description**: Premium Black Pepper offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Srilanka Cinomon / Cinomom Ind (₹220 / 250g)
+- **URL**: https://www.nutshub.online/products/srilanka-cinomon-cinomom-ind
+- **Category**: spices-herbs
+- **Description**: Premium Srilanka Cinomon / Cinomom Ind offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Star Seed (₹425 / 250g)
+- **URL**: https://www.nutshub.online/products/star-seed
+- **Category**: spices-herbs
+- **Description**: Premium Star Seed offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Clove (₹395 / 250g)
+- **URL**: https://www.nutshub.online/products/clove
+- **Category**: spices-herbs
+- **Description**: Premium Clove offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Laddu Gonth (₹215 / 250g)
+- **URL**: https://www.nutshub.online/products/laddu-gonth
+- **Category**: spices-herbs
+- **Description**: Premium Laddu Gonth offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Lucknow Souf / Bady Sounf (₹290 / 250g)
+- **URL**: https://www.nutshub.online/products/lucknow-souf-bady-sounf
+- **Category**: spices-herbs
+- **Description**: Premium Lucknow Souf / Bady Sounf offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Kalpasi (₹290 / 250g)
+- **URL**: https://www.nutshub.online/products/kalpasi
+- **Category**: spices-herbs
+- **Description**: Premium Kalpasi offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Badam Gonth (₹215 / 250g)
+- **URL**: https://www.nutshub.online/products/badam-gonth
+- **Category**: spices-herbs
+- **Description**: Premium Badam Gonth offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Black Cardamom (50gms: Rs. 600 | 1 Kg: Rs. 2400 / 250g)
+- **URL**: https://www.nutshub.online/products/black-cardamom
+- **Category**: spices-herbs
+- **Description**: Premium Black Cardamom offering rich flavors and dense nutritional value. Perfect for daily consumption.
+- **Benefits**: Healthy Snacking, Daily Nutrition, Rich Flavor
+
+### Marati Moggu (₹275 / 250g)
+- **URL**: https://www.nutshub.online/products/marati-moggu
+- **Category**: spices-herbs
+- **Description**: Dried kapok buds, aromatic spice with a flavor between mustard and pepper. Key for Karnataka Bisi Bele Bath.
+- **Benefits**: Gastric Ease, Anti-Asthma, High Nutrients, Aroma
+
+### Jathipathiri (₹775 / 250g)
+- **URL**: https://www.nutshub.online/products/jathipathiri
+- **Category**: spices-herbs
+- **Description**: Hand-sorted whole nutmeg aril blades (mace). Gives a warm, spicy flavor milder than nutmeg. Ideal for biryanis.
+- **Benefits**: Nerve Soother, Digestive Fuel, Joint Pain Relief, Flavor
+
+### Ajwain (₹225 / 250g)
+- **URL**: https://www.nutshub.online/products/ajwain
+- **Category**: spices-herbs
+- **Description**: Pungent carom seeds containing thymol. Extensively used in fried savories, flatbreads, and to aid digestion.
+- **Benefits**: Instant Indigestion Relief, Acidity Killer, Asthma Ease, High Calcium
+
+### Shahi Jeera (₹280 / 250g)
+- **URL**: https://www.nutshub.online/products/shahi-jeera
+- **Category**: spices-herbs
+- **Description**: Authentic dark caraway seeds. Sweet, earthy aroma, widely used in biryanis and Mughlai recipes.
+- **Benefits**: Digestive Fuel, Antispasmodic, Stomach Ease, Rich Aroma
+
+### Nutmeg (₹315 / 250g)
+- **URL**: https://www.nutshub.online/products/nutmeg
+- **Category**: spices-herbs
+- **Description**: Whole dried nutmeg kernels. Warm, sweet aroma, freshly grated into milk desserts, baked goods, and curries.
+- **Benefits**: Deep Sleep, Pain Reliever, Brain Stimulant, Skin Clarity
+
+### Ellam (Cardamom) (₹1150 / 250g)
+- **URL**: https://www.nutshub.online/products/ellam-cardamom
+- **Category**: spices-herbs
+- **Description**: Bold 8mm green cardamom pods. Extremely fragrant, hand-sorted. Ideal for sweet dishes, kheer, and tea.
+- **Benefits**: Lower BP, Gastric Antacid, Breath Purifier, Aroma
+
+### Cane Sugar / Jaggery (₹45 / 250g)
+- **URL**: https://www.nutshub.online/products/cane-sugar-jaggery
+- **Category**: sugars-sweets-candies
+- **Description**: Healthy alternative to white sugar. Naturally produced unrefined brown cane sugar, rich in minerals.
+- **Benefits**: Detoxifier, Anemia Shield, Digestive Flow, Mineral Base
+
+### Herbal Sugar (₹65 / 250g)
+- **URL**: https://www.nutshub.online/products/herbal-sugar
+- **Category**: sugars-sweets-candies
+- **Description**: Cane sugar infused with digestion-assisting and cooling Ayurvedic herbs. Healthy and fragrant sweetener.
+- **Benefits**: Low Acidity, Digestive Flow, Aromatic, Natural Herbs
+
+### Palm Jaggery (₹215 / 250g)
+- **URL**: https://www.nutshub.online/products/palm-jaggery
+- **Category**: sugars-sweets-candies
+- **Description**: Unrefined palm tree sap sugar. High in iron, calcium, and micro-nutrients. Acts as a natural body detoxifier.
+- **Benefits**: High Calcium, Detoxifies Liver, Clears Cough, Low GI
+
+### Makana (₹490 / 250g)
+- **URL**: https://www.nutshub.online/products/makana
+- **Category**: sugars-sweets-candies
+- **Description**: Puffed lotus seeds, highly crisp and clean. Ideal for roasting with ghee and salt for a healthy low-calorie snack.
+- **Benefits**: Weight Loss, Kidney Support, Anti-Aging, Gluten Free
+
+### Ginger Candy (₹235 / 250g)
+- **URL**: https://www.nutshub.online/products/ginger-candy
+- **Category**: sugars-sweets-candies
+- **Description**: Chewy candied ginger chunks. Sweet taste with a warm, spicy ginger kick. Excellent for throat soothing.
+- **Benefits**: Nausea Relief, Throat Soother, Warm Energy, Digestion
+
+### Mango Candy (₹220 / 250g)
+- **URL**: https://www.nutshub.online/products/mango-candy
+- **Category**: sugars-sweets-candies
+- **Description**: Juicy candied mango bites, sweet with a mild tangy kick. Extremely popular chew snack for kids.
+- **Benefits**: Tasty Treat, Quick Fuel, Sparks Saliva, Tropical
+
+### Rock Sugar Candy (₹70 / 250g)
+- **URL**: https://www.nutshub.online/products/rock-sugar-candy
+- **Category**: sugars-sweets-candies
+- **Description**: Unrefined white rock sugar candy crystals. Traditionally used as mouth freshener with fennel seeds.
+- **Benefits**: Throat Soother, Hemoglobin Boost, Cools Body, Mouth Fresh
+
+### Sounf Roasted (₹170 / 250g)
+- **URL**: https://www.nutshub.online/products/sounf-roasted
+- **Category**: sugars-sweets-candies
+- **Description**: Crunchy dry-roasted fennel mouth freshener. Delightfully sweet and refreshing after meals.
+- **Benefits**: Bloating Relief, Freshens Breath, Aids Digestion, Fiber Source
+
+### Stone Chocolate (₹200 / 250g)
+- **URL**: https://www.nutshub.online/products/stone-chocolate
+- **Category**: sugars-sweets-candies
+- **Description**: Delicious milk chocolate drops encased in a realistic stone-like sugar coating. Favorite kids treat.
+- **Benefits**: Quick Energy, Sweet Treat, Kids Favorite, Cocoa Flavor
+
+### Gems Chocolate Loose (₹200 / 250g)
+- **URL**: https://www.nutshub.online/products/gems-chocolate-loose
+- **Category**: sugars-sweets-candies
+- **Description**: Classic round milk chocolate buttons covered in multi-colored crispy candy shells.
+- **Benefits**: Chocolate Cravings, Colorful Snack, Quick Sugar, Fun Treat
+
+### Diamond Sugar (₹90 / 250g)
+- **URL**: https://www.nutshub.online/products/diamond-sugar
+- **Category**: sugars-sweets-candies
+- **Description**: Small, diamond-shaped rock sugar candy crystals. Popular offering in traditional temples and ceremonies.
+- **Benefits**: Instant Glucose, Soothes Coughs, Body Coolant, Traditional
+
+### Mouth Freshner (₹150 / 250g)
+- **URL**: https://www.nutshub.online/products/mouth-freshner
+- **Category**: sugars-sweets-candies
+- **Description**: Signature aromatic blend of sesame, roasted coriander, fennel, melon seeds, and candy.
+- **Benefits**: Breath Freshness, Aids Digestion, Rich in Calcium, Crunchy Mix

@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/db.php';
+require_once __DIR__ . '/auth_helper.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 
@@ -115,6 +116,7 @@ if ($method === 'POST') {
 }
 
 if ($method === 'GET') {
+    require_admin_auth();
     if (!$pdo) {
         echo json_encode(["success" => false, "data" => []]);
         exit();
@@ -124,6 +126,49 @@ if ($method === 'GET') {
         echo json_encode(["success" => true, "data" => $stmt->fetchAll()]);
     } catch (\PDOException $e) {
         echo json_encode(["success" => false, "error" => $e->getMessage()]);
+    }
+    exit();
+}
+if ($method === 'PUT') {
+    require_admin_auth();
+    $input = json_decode(file_get_contents("php://input"), true);
+    $id = isset($_GET['id']) ? intval($_GET['id']) : (isset($input['id']) ? intval($input['id']) : 0);
+    $status = isset($input['status']) ? trim($input['status']) : '';
+    if (!$id || !$status) {
+        echo json_encode(["success" => false, "error" => "Order ID and status are required"]);
+        exit();
+    }
+    if ($pdo) {
+        try {
+            $stmt = $pdo->prepare("UPDATE orders SET status = ? WHERE id = ?");
+            $stmt->execute([$status, $id]);
+            echo json_encode(["success" => true, "message" => "Order status updated"]);
+        } catch (\PDOException $e) {
+            echo json_encode(["success" => false, "error" => $e->getMessage()]);
+        }
+    } else {
+        echo json_encode(["success" => false, "error" => "Database unavailable"]);
+    }
+    exit();
+}
+
+if ($method === 'DELETE') {
+    require_admin_auth();
+    $id = isset($_GET['id']) ? intval($_GET['id']) : 0;
+    if (!$id) {
+        echo json_encode(["success" => false, "error" => "Order ID required"]);
+        exit();
+    }
+    if ($pdo) {
+        try {
+            $stmt = $pdo->prepare("DELETE FROM orders WHERE id = ?");
+            $stmt->execute([$id]);
+            echo json_encode(["success" => true, "message" => "Order deleted"]);
+        } catch (\PDOException $e) {
+            echo json_encode(["success" => false, "error" => $e->getMessage()]);
+        }
+    } else {
+        echo json_encode(["success" => false, "error" => "Database unavailable"]);
     }
     exit();
 }

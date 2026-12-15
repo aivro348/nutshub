@@ -2,7 +2,7 @@ import os
 import shutil
 import zipfile
 
-root = "/Users/hrishi/Desktop/nutshub"
+root = os.path.dirname(os.path.abspath(__file__))
 deploy_dir = os.path.join(root, "deploy_pkg")
 
 # Clean existing deploy_pkg
@@ -119,6 +119,10 @@ htaccess = """<IfModule mod_rewrite.c>
 
   # Disable Directory Browsing safely
   Options -Indexes
+
+  # Pass Authorization header to PHP
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
   # Route API requests to index.php without 307 redirects
   RewriteCond %{REQUEST_URI} ^/api/ [NC]

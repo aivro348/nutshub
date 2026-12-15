@@ -3,8 +3,9 @@ import InteractiveCashew from "@/components/InteractiveCashew";
 import PageHeroHeader from "@/components/PageHeroHeader";
 
 export const metadata = {
-  title: "Why Choose Us | The NutsHub Difference",
-  description: "Discover why NutsHub jumbo almonds, W180 cashews, and Kashmiri walnuts are rated Bangalore's best dry fruits store."
+  title: "Why Us — Direct Sourcing & Freshness",
+  description: "Discover why NutsHub jumbo almonds, W180 cashews, and Kashmiri walnuts are rated Bangalore's best dry fruits store.",
+  alternates: { canonical: "/why-us" },
 };
 
 export default function WhyUsPage() {

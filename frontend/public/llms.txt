@@ -1,0 +1,23 @@
+# NutsHub — Royal Dry Fruits & Botanical Atelier (Bangalore, India)
+
+> NutsHub (https://www.nutshub.online) is Bangalore's premier luxury dry fruit, exotic nut, spice, and custom gift box retailer with flagship stores in Panathur and Koramangala, offering 30-45 minute express delivery across Bengaluru.
+
+## Key Facts
+- **Brand Name**: NutsHub
+- **Website**: https://www.nutshub.online
+- **Phone / WhatsApp**: +91 94805 17939
+- **Store 1 (Panathur Flagship)**: Vaswani Reserve 84/2, Panathur Main Road, Kadubeesanahalli, Bengaluru, Karnataka 560103 (10:00 AM - 10:00 PM daily)
+- **Store 2 (Koramangala)**: 36/1, 1st Main Rd, below Seva In Action, S.T. Bed, 4th Block, Koramangala, Bengaluru, Karnataka 560034 (10:00 AM - 10:00 PM daily)
+- **Delivery**: 30-45 minute express delivery across Bengaluru (free delivery above ₹5,000)
+- **Specialties**: Kashmiri Mamra Almonds, W180 King Cashews, Iranian & USA Pistachios, Kashmiri Walnut Giri, Medjool & Ajwa Dates, Saffron, Organic Seeds, and Corporate/Festive Gift Boxes.
+
+## Main Pages
+- [Home](https://www.nutshub.online/): Overview, featured reserves, and store highlights
+- [Full Product Catalog](https://www.nutshub.online/products): All 94 dry fruits, nuts, spices, seeds & sweets with live INR pricing
+- [Custom Gift Boxes](https://www.nutshub.online/gift-box): Build bespoke corporate and festive dry fruit hampers
+- [About & Store Locations](https://www.nutshub.online/about): Panathur & Koramangala showroom details
+- [Why NutsHub](https://www.nutshub.online/why-us): Direct sourcing, nitrogen-flushed freshness & quality standards
+- [Customer Reviews](https://www.nutshub.online/reviews): Verified Bengaluru customer testimonials
+- [FAQ](https://www.nutshub.online/faq): Delivery, storage, and bulk gifting answers
+- [Contact](https://www.nutshub.online/contact): Direct store phone, WhatsApp, and directions
+- [Full Catalog for AI (llms-full.txt)](https://www.nutshub.online/llms-full.txt): Complete product-by-product catalog with prices and health benefits

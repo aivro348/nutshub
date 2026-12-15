@@ -16,7 +16,7 @@ export function formatImageUrl(image) {
   return `/${image}`;
 }
 
-export default function ProductVisual({ product, width = "100%", height = "100%", zoomable = true }) {
+export default function ProductVisual({ product, width = "100%", height = "100%", zoomable = true, priority = false }) {
   const [zoomState, setZoomState] = useState({ isZoomed: false, originX: 50, originY: 50 });
   const [imgError, setImgError] = useState(false);
 
@@ -54,8 +54,12 @@ export default function ProductVisual({ product, width = "100%", height = "100%"
     >
       <Image 
         src={src} 
-        alt={product?.name || "NutsHub Dry Fruit"} 
+        alt={product?.name ? `${product.name} — NutsHub Premium Dry Fruits Bangalore` : "NutsHub Premium Dry Fruits & Nuts"} 
+        title={product?.name ? `${product.name} | NutsHub` : "NutsHub"}
         fill
+        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        decoding="async"
         unoptimized={isDataUrl}
         sizes="(max-width: 768px) 100vw, 33vw"
         onError={() => setImgError(true)}

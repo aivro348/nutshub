@@ -15,13 +15,30 @@ export default function LoginPage() {
   const usernameRef = useRef(null);
 
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const auth = sessionStorage.getItem("nutshub_admin_auth");
-      if (auth === "authenticated") {
-        router.push("/admin");
-      }
-    }
-    // Auto-focus username field
+    const verifyExistingSession = async () => {
+      if (typeof window === "undefined") return;
+      const token = sessionStorage.getItem("nutshub_admin_token");
+      if (!token) return;
+
+      try {
+        const res = await fetch("/api/login.php?action=verify", {
+          headers: { Authorization: `Bearer ${token}` }
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.success && data.authenticated) {
+            router.push("/admin");
+            return;
+          }
+        }
+      } catch (e) {}
+
+      sessionStorage.removeItem("nutshub_admin_auth");
+      sessionStorage.removeItem("nutshub_admin_user");
+      sessionStorage.removeItem("nutshub_admin_token");
+    };
+
+    verifyExistingSession();
     usernameRef.current?.focus();
   }, [router]);
 
@@ -33,6 +50,12 @@ export default function LoginPage() {
     const cleanUser = username.trim();
     const cleanPass = password.trim();
 
+    if (!cleanUser || !cleanPass) {
+      setError("Admin ID and Password are required.");
+      setIsLoading(false);
+      return;
+    }
+
     try {
       const res = await fetch("/api/login.php", {
         method: "POST",
@@ -41,38 +64,19 @@ export default function LoginPage() {
       });
       const data = await res.json();
 
-      if (data.success && data.authenticated) {
+      if (res.ok && data.success && data.authenticated && data.token) {
         sessionStorage.setItem("nutshub_admin_auth", "authenticated");
-        sessionStorage.setItem("nutshub_admin_user", cleanUser);
-        if (data.token) {
-          sessionStorage.setItem("nutshub_admin_token", data.token);
-        }
+        sessionStorage.setItem("nutshub_admin_user", data.user?.username || cleanUser);
+        sessionStorage.setItem("nutshub_admin_token", data.token);
         router.push("/admin");
       } else {
         setError(data.error || "Invalid credentials. Please verify your Admin ID and Password.");
         setIsLoading(false);
       }
     } catch (err) {
-      if (
-        (cleanUser === "Nutshub@1604" && cleanPass === "Nutshub@1604") ||
-        (cleanUser === "admin" && (cleanPass === "Nutshub@1604" || cleanPass === "nutshub2026"))
-      ) {
-        const dummyToken = `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.${btoa(JSON.stringify({ user: cleanUser, exp: Date.now() + 86400000 }))}.sig`;
-        sessionStorage.setItem("nutshub_admin_auth", "authenticated");
-        sessionStorage.setItem("nutshub_admin_user", cleanUser);
-        sessionStorage.setItem("nutshub_admin_token", dummyToken);
-        router.push("/admin");
-      } else {
-        setError("Invalid credentials. Please verify your Admin ID and Password.");
-        setIsLoading(false);
-      }
+      setError("Unable to reach authentication server. Please try again.");
+      setIsLoading(false);
     }
-  };
-
-  const handleQuickFill = () => {
-    setUsername("Nutshub@1604");
-    setPassword("Nutshub@1604");
-    setError("");
   };
 
   return (
@@ -219,21 +223,6 @@ export default function LoginPage() {
               )}
             </button>
           </form>
-
-          {/* Quick Credentials Box */}
-          <div className="hint-box">
-            <div className="hint-text">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                <circle cx="12" cy="12" r="10" />
-                <line x1="12" y1="16" x2="12" y2="12" />
-                <line x1="12" y1="8" x2="12.01" y2="8" />
-              </svg>
-              <span>Default: <code>admin</code> / <code>nutshub2026</code></span>
-            </div>
-            <button type="button" className="quick-fill-btn" onClick={handleQuickFill}>
-              Auto-fill ⚡
-            </button>
-          </div>
 
           {/* Back Link */}
           <div className="form-bottom">

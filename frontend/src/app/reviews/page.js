@@ -2,8 +2,9 @@ import TestimonialCarousel from "@/components/TestimonialCarousel";
 import PageHeroHeader from "@/components/PageHeroHeader";
 
 export const metadata = {
-  title: "Customer Reviews & Testimonials | NutsHub Bangalore",
-  description: "Read 5,000+ verified customer reviews for NutsHub dry fruits, jumbo cashews, Mamra almonds, and same-day delivery in Bangalore."
+  title: "Reviews — Verified Bangalore Customers",
+  description: "Read 5,000+ verified customer reviews for NutsHub dry fruits, jumbo cashews, Mamra almonds, and same-day delivery in Bangalore.",
+  alternates: { canonical: "/reviews" },
 };
 
 export default function ReviewsPage() {

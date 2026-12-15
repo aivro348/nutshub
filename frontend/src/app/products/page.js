@@ -5,8 +5,9 @@ import PageHeroHeader from "@/components/PageHeroHeader";
 import { PRODUCTS } from "@/data/products";
 
 export const metadata = {
-  title: "Premium Dry Fruits Catalog | NutsHub Bangalore",
-  description: "Explore 100+ jumbo almonds, W180 cashews, Iranian pistachios, Medjool dates, organic seeds, and exotic dried fruits at NutsHub with Amazon-style filters."
+  title: "Products — Dry Fruits & Nuts Catalog",
+  description: "Explore 90+ jumbo Mamra almonds, W180 cashews, Iranian pistachios, Medjool dates, organic seeds, and exotic dried fruits at NutsHub Bangalore.",
+  alternates: { canonical: "/products" },
 };
 
 export default function ProductsPage() {
